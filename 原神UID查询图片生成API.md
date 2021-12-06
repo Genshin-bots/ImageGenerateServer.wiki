@@ -1,4 +1,4 @@
-接口地址：[https://yuanshen.minigg.cn/generator/user_info][1]
+接口地址：/generator/user_info
 
 请求方式：Post
 
@@ -183,5 +183,3 @@ POST参数
 1.Image_url：图片路径，拼接接口域名即可
 
 2.retcode：目前返回值默认为0，预留参数，目前未定义
-
-  [1]: https://yuanshen.minigg.cn/generator/user_info
