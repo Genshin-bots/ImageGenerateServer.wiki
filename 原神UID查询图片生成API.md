@@ -8,7 +8,7 @@
 #### **/images/filename.png**   下载图片
 
 ## `POST` 生成数据
-### **/generator/user_info**  生成角色图片 
+### **/generator/user_info**   生成角色图片 
 ## `GET`附带参数：
 > `style`: 样式名称（如果不带样式参数，默认以fancy样式返回）
 #### 目前支持的样式&样式支持的参数：
