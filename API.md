@@ -1,4 +1,4 @@
-DEMO接口地址：[MiniGG](https://yuanshen.minigg.cn/generator/user_info)
+##### DEMO接口地址：[MiniGG](https://yuanshen.minigg.cn/generator/user_info)
 
 请求方式：`POST`
 
@@ -14,9 +14,12 @@ DEMO接口地址：[MiniGG](https://yuanshen.minigg.cn/generator/user_info)
 #### 目前支持的样式&样式支持的参数：
 |样式名称|支持参数|
 |---|---|
-|fancy|`bg_url`: 背景图片链接<br>可省略bg_url参数|
-|egenshin|`uid`: 查询结果显示的uid<br>`avatar`: 查询者的QQ号码或自定义头像的url (仅支持http/https)<br>`nickname`: 查询者的昵称<br>可省略uid/qid/nickname参数|
 |text|暂无参数支持|
+|fancy|^`bg_url`: 背景图片链接|
+|adachi|^`uid`: 查询结果显示的uid<br>^`avatar`: 查询者的QQ号码或自定义头像的url (仅支持http/https)<br>^`nickname`: 查询者的昵称<br>|
+|egenshin|^`uid`: 查询结果显示的uid<br>^`avatar`: 查询者的QQ号码或自定义头像的url (仅支持http/https)<br>^`nickname`: 查询者的昵称<br>|
+
+> 带^参数可省略
 
 ### 请求Demo（以egenshin样式为例）
 
