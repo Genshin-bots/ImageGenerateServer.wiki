@@ -1,6 +1,7 @@
-##### DEMO接口地址：[MiniGG](https://yuanshen.minigg.cn/generator/user_info)
-
-请求方式：`POST`
+**[DEMO](https://yuanshen.minigg.cn/) 接口地址：**
+- [user_info](https://yuanshen.minigg.cn/generator/user_info) `POST | GET`
+- [image](https://yuanshen.minigg.cn/image/) `GET`
+- [index](https://yuanshen.minigg.cn/) `GET`
 
 # API 列表
 
